@@ -1,0 +1,22 @@
+# DDCET GO
+
+> Android mock test preparation app for the Diploma to Degree entrance test (DDCET), built by O'Clock Technologies.
+
+## Overview
+- Target exam: Diploma to Degree entrance test (DDCET)
+- Pricing: First mock test is free; a one-time ₹799 payment unlocks all remaining mock test papers (no subscriptions or recurring charges).
+- Launch date: 15 December 2026 on Google Play
+- Key reports: Per-topic report, per-subject report, per-exam report, per-mock-test report, overall performance analysis, and anytime customer support.
+- Disclaimer: DDCET GO is an independent exam-preparation app and is not affiliated with any government or exam-conducting authority.
+
+## Pages
+- `/` — Home: overview, app preview, feature highlights, pricing, 3-step workflow, screenshots, and FAQ
+- `/features` — Features: detailed explanations and sample UI previews for all 6 benefits
+- `/contact` — Contact Us: support form and direct contact details
+- `/privacy-policy` — Privacy Policy: data collection and Supabase storage notice
+- `/terms-and-conditions` — Terms & Conditions: service usage and pricing terms
+
+## Contact
+- Operator: O'Clock Technologies, Rajkot, Gujarat, India
+- Email: ddcetgo@gmail.com
+- Phone: +91 9081908466
