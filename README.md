@@ -189,17 +189,3 @@ Source maps are disabled in `client/vite.config.js` (`build.sourcemap: false`).
    - `SUPABASE_KEY=<your-supabase-publishable-key>`
 4. **HTTPS & Proxy Settings**: Render and Railway terminate TLS at their proxy and forward `X-Forwarded-Proto`. The server enables `trust proxy = 1`, redirects `x-forwarded-proto: http` requests to HTTPS (`301`), and emits `Strict-Transport-Security` (HSTS), strict CSP, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, and `Permissions-Policy` headers in production.
 
----
-
-## 7. Uploading via the GitHub Website
-
-GitHub's browser uploader ignores `.gitignore`, so **never** drag `server/.env`, `client/.env`, `node_modules/`, or `client/dist/` into GitHub.
-
-1. Make a temporary copy of `ddcetgo` (e.g. `ddcetgo-upload` on your Desktop).
-2. Inside the temporary copy, delete:
-   - `client/node_modules`, `server/node_modules`, `client/dist`
-   - `server/.env` (and `client/.env` if present)
-   - Optional raw root files (`home.jpeg`, `exams.jpeg`, `result.jpeg`, `help.jpeg`, `logo.png`)—compressed assets are already inside `client/public/`
-3. On GitHub.com, create a new repository (leave it empty—do not initialize with README) -> click **uploading an existing file** -> drag the contents inside `ddcetgo-upload` (`client/`, `server/`, `.gitignore`, `README.md`, `SECURITY_AUDIT.md`) -> **Commit changes**.
-4. Delete the temporary `ddcetgo-upload` folder once uploaded.
-
